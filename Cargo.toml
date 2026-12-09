@@ -4,5 +4,5 @@ members = [
     "week2/rust-file-reader",
 ]
 exclude = [
-    "week3/rust-structs-types-enums/examples/*/*",
+    "week3/rust-structs-types-enums/examples",
 ]
