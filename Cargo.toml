@@ -3,3 +3,6 @@ resolver = "2"
 members = [
     "week2/rust-file-reader",
 ]
+exclude = [
+    "week3/rust-structs-types-enums/examples/*/*",
+]
