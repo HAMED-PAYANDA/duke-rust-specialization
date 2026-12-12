@@ -5,6 +5,6 @@ members = [
     "week3/file-size-formatter",
 ]
 exclude = [
-    "week3/rust-structs-types-enums/examples",
+    "week4/applied-rust",
 ]
 

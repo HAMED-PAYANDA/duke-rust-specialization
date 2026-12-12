@@ -25,3 +25,5 @@ rustc-ice-*.txt
 
 # Ignore nested build artifacts in excluded crates
 **/target/
+
+week4/applied-rust/
