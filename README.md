@@ -31,10 +31,10 @@ cargo run -p rust-file-reader -- LICENSE
 
 1. Generate a new crate under the appropriate week folder:
    ```bash
-   mkdir -p week3
-   cargo new week3/<project-name>
+   mkdir -p week4
+   cargo new week4/<project-name>
    ```
-2. Add `"week3/<project-name>"` to the `members` list in the root `Cargo.toml`.
+2. Add `"week4/<project-name>"` to the `members` list in the root `Cargo.toml`.
 
 ## License
 
