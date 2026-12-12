@@ -87,9 +87,7 @@ impl Sizes {
 }
 
 fn parse_non_negative_f64(s: &str) -> Result<f64, String> {
-    let val: f64 = s
-        .parse()
-        .map_err(|_| format!("Invalid number '{}'.", s))?;
+    let val: f64 = s.parse().map_err(|_| format!("Invalid number '{}'.", s))?;
 
     if !val.is_finite() || val < 0.0 {
         return Err(format!(
