@@ -16,3 +16,4 @@ fn main() {
 
     println!("Total area: {} sq. units", total_area);
 }
+

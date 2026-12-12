@@ -13,12 +13,12 @@ fn main() {
     //         'a' | 'e' | 'i' | 'o' | 'u' => println!("Got a vowel!"),
     //         _ => continue,
     //     }
-    // }
+    // //}
 
     // Split and collect into a vector
-    //let words: Vec<&str> = sentence.split_whitespace().collect();
-    let words = sentence.split(' ').collect::<Vec<&str>>();
-    //println!("{:?}", words);
+    // let words: Vec<&str> = sentence.split_whitespace().collect();
+    // let words = sentence.split(' ').collect::<Vec<&str>>();
+    // println!("{:?}", words);
 
     let reversed = sentence.chars().rev().collect::<String>();
     println!("{}", reversed);

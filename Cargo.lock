@@ -3,5 +3,13 @@
 version = 4
 
 [[package]]
+name = "file-size-formatter"
+version = "0.1.0"
+
+[[package]]
+name = "hashmap-loops"
+version = "0.1.0"
+
+[[package]]
 name = "rust-file-reader"
 version = "0.1.0"
