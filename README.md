@@ -8,7 +8,7 @@ Monorepo tracking coursework, labs, and projects for the Rust Programming Specia
 | :--- | :--- | :--- | :--- |
 | Week 1 | [rust-setup](week1/rust-setup) | Rust toolchain, Cargo, GitHub Codespaces setup | Completed |
 | Week 2 | [rust-file-reader](week2/rust-file-reader) | CLI arguments, `BufReader`, `match` error handling, integration tests | Completed |
-| Week 3 | *Upcoming* | Structs, enums, traits, collections | Planned |
+| Week 3 | [file-size-formatter](week3/file-size-formatter) | Structs, enums, `impl` blocks, `Debug` trait, string parsing, error handling | Completed |
 | Week 4 | *Upcoming* | Applied Rust projects | Planned |
 
 ## Workspace Commands
