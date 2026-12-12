@@ -1,9 +1,11 @@
 [workspace]
 resolver = "2"
 members = [
-    "week2/rust-file-reader", "week3/file-size-formatter",
+    "week2/rust-file-reader",
+    "week3/file-size-formatter",
     "week3/hashmap-loops",
 ]
 exclude = [
     "week3/rust-structs-types-enums/examples",
 ]
+
